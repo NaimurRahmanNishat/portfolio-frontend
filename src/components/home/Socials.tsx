@@ -28,7 +28,7 @@ const socialLinks: socialLinksProps[] = [
     name: "GitHub" 
   },
   { 
-    path: "https://www.facebook.com/profile.php?id=61576332312271", 
+    path: "https://www.facebook.com/profile.php?id=61596045790043", 
     logo: FaFacebook, 
     className: "bg-blue-700 text-white p-2 rounded-full hover:bg-blue-800", 
     name: "Facebook" 
