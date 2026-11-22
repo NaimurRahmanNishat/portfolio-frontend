@@ -24,10 +24,8 @@ const role: string[] = [
 ];
 
 // CV links
-const cvView: string =
-  "https://drive.google.com/file/d/1zbiffayvfd_yGARTtg3h2i_SzWZci0Tj/view?usp=drive_link";
-const cvDownload: string =
-  "https://drive.google.com/uc?export=download&id=1zbiffayvfd_yGARTtg3h2i_SzWZci0Tj";
+const cvView: string = "/Naimur_Rahman.pdf";
+const cvDownload: string = "/Naimur_Rahman.pdf";
 
 // Typewriter intro
 const typewrite: string[] = [
