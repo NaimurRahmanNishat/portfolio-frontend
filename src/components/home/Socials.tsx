@@ -16,7 +16,7 @@ interface socialLinksProps {
 
 const socialLinks: socialLinksProps[] = [
   { 
-    path: "https://www.linkedin.com/in/naimur-rahman-0a8046381", 
+    path: "https://www.linkedin.com/in/md-naimur-rahman-0a8046381/", 
     logo: FaLinkedin, 
     className: "bg-blue-600 text-white p-2 rounded-full hover:bg-blue-700", 
     name: "LinkedIn" 
